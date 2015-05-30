@@ -19,6 +19,7 @@ Características:
 
 Diferencias con el modelo Scrum
 * Es iterativo y ágil, aunque el método Scrum obtiene entradas rápidas también.
+
 ## Requerimientos 
 Proceso en el cual se averigua por lo general circunstancias difíciles que se desea construir.
 Por eso nace la Ingeniería de Requerimientos que es la disciplina para desarrollar una especificación completa, consistente y no ambigua, la cual servirá como base para acuerdos comunes entre todas las partes involucradas y en dónde se describen las funciones que realizará el sistema. 
